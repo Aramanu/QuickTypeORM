@@ -1,0 +1,13 @@
+{
+   "compilerOptions": {
+      "target": "es6",
+      "module": "commonjs",
+      "rootDir": "./src",
+      "outDir": "./build",
+      "emitDecoratorMetadata": true,
+      "experimentalDecorators": true,
+      "sourceMap": true,
+      "strictPropertyInitialization": false,
+      "types": ["node"]
+   }
+}

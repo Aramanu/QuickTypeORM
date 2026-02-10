@@ -1,0 +1,20 @@
+{
+   "name": "quicktypeorm",
+   "version": "0.0.1",
+   "description": "Awesome project developed with TypeORM.",
+   "type": "commonjs",
+   "devDependencies": {
+      "ts-node": "^10.9.2",
+      "@types/node": "^20.10.0",
+      "typescript": "^5.3.3"
+   },
+   "dependencies": {
+      "typeorm": "^0.3.20",
+      "reflect-metadata": "^0.2.1",
+      "pg": "^8.11.3"
+   },
+   "scripts": {
+      "start": "ts-node src/index.ts",
+      "typeorm": "node --require ts-node/register ./node_modules/typeorm/cli.js"
+   }
+}
